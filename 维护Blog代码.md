@@ -16,4 +16,4 @@
 
 ### Git提交修改
    
-    $ git commit -a 'message' xxxx.md
+    $ git commit -a 'message' path/to/file
